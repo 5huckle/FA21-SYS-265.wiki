@@ -1,3 +1,9 @@
+# How to deploy ADDS
+
+1. Use 'Manage' on the top right, select 'Add Roles and Features'
+
+2. Find Active Directory Domain Services, follow all prompts to install. Create a new forest, use yourname.local as the domain.
+
 # DOCKER LAB
 
 New-ADOrganizationalUnit -Name "lorem ipsum" # This adds a new organizational unit via Powershell
